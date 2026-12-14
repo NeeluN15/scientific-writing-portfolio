@@ -1,62 +1,51 @@
 # Scientific Writing Portfolio
 
-**Scientific Writing | Research Communication | Biotechnology | Healthcare Innovation**
+A portfolio of scientific writing, research communication, biotechnology explainers, and evidence-based industry commentary.
 
-Welcome to my scientific writing portfolio.
+This repository showcases independent writing exercises focused on communicating scientific research accurately, clearly, and effectively to academic, industry, and general audiences.
 
-I work at the intersection of biotechnology, scientific research, and communication. My focus is on making complex scientific ideas clear, engaging, and accessible without compromising scientific accuracy.
+## About
 
-This portfolio showcases independent writing samples, research-based commentary, and biotechnology-focused content.
+I have a background in biotechnology and an interest in translating scientific research into accessible, evidence-based communication.
 
-## Areas of Writing
+My writing interests include:
 
-- **Scientific explainers:** Making scientific concepts and methods easier to understand.
-- **Research commentary:** Interpreting research findings, evaluating evidence, and communicating scientific significance.
-- **Biotechnology industry writing:** Exploring developments, challenges, and opportunities in biotechnology and healthcare.
-- **Research paper breakdowns:** Summarising study objectives, methodologies, findings, and limitations.
-- **Healthcare and innovation:** Communicating ideas around translational research, diagnostics, and emerging healthcare technologies.
+- Antimicrobial resistance and infectious diseases
+- Molecular biology and biotechnology
+- Healthcare innovation and diagnostics
+- Vaccines and immunology
+- Clinical research and scientific developments
+- Biotechnology industry and translational research
 
-## Selected Writing Samples
+## Portfolio Samples
 
-### 1. Scientific Explainer
-[Understanding the Kirby–Bauer Disk Diffusion Test](portfolio-samples/01-scientific-explainer/kirby-bauer-disk-diffusion.md)
+The portfolio includes scientific explainers, research commentary, literature reviews, research proposal concepts, scientific editing exercises, industry case studies, clinical research communication, and press releases.
 
-An accessible explanation of antimicrobial susceptibility testing, inhibition zones, and interpretation.
+**Currently developed:** 10 independent writing samples.
 
-### 2. Research Commentary
-[From Research Finding to Scientific Claim: Why Interpretation Matters](portfolio-samples/02-research-commentary/from-research-finding-to-scientific-claim.md)
+[Explore Portfolio Samples](portfolio-samples/README.md)
 
-An exploration of how experimental evidence, controls, and limitations shape responsible scientific conclusions.
+## Research Interests
 
-### 3. Industry Thought Leadership
-[Biotechnology Innovation Requires More Than Manufacturing Capacity](portfolio-samples/03-industry-thought-leadership/beyond-biotechnology-manufacturing.md)
+My research interests include antimicrobial resistance, infectious diseases, vaccines, immunology, diagnostics, biosensors, and translational biotechnology.
 
-A perspective on the broader research, collaboration, and translation ecosystem needed for biotechnology innovation.
-
-## My Approach
-
-My writing process prioritises:
-
-- Evidence-based research and reliable references.
-- Scientific accuracy and responsible interpretation.
-- Clear structure and reader-friendly explanations.
-- Distinguishing established findings from hypotheses and opinions.
-- Careful editing and fact-checking.
+[Explore Research Notes](research-notes/README.md)
 
 ## Writing Process
 
-See [Writing Process](writing-process/README.md) for an overview of my approach to research, drafting, fact-checking, and editing.
+My approach to scientific writing focuses on:
 
-## Research Notes
+- Understanding the research question and intended audience.
+- Using credible scientific literature and primary sources.
+- Maintaining scientific accuracy and appropriate terminology.
+- Distinguishing established findings from hypotheses and interpretations.
+- Communicating limitations and uncertainty responsibly.
+- Providing relevant references and source links.
 
-Visit [Research Notes](research-notes/README.md) for my approach to organising scientific reading and research insights.
+[Explore Writing Process](writing-process/README.md)
 
-## About This Portfolio
+## Contact
 
-These are independently developed portfolio samples created to demonstrate my writing and research communication abilities. They are not commissioned client work.
+For scientific writing, research communication, and biotechnology-related collaborations, connect with me through [LinkedIn](www.linkedin.com/in/neelu-nargund-525102214)
 
-The portfolio will continue to evolve as I explore new research areas and develop additional writing samples.
 
----
-
-*Interested in scientific writing, research communication, or biotechnology content? Feel free to connect.*
