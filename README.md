@@ -1,51 +1,78 @@
-# Scientific Writing Portfolio
+# Scientific Writing & Research Communication Portfolio
 
 A portfolio of scientific writing, research communication, biotechnology explainers, and evidence-based industry commentary.
 
-This repository showcases independent writing exercises focused on communicating scientific research accurately, clearly, and effectively to academic, industry, and general audiences.
-
 ## About
 
-I have a background in biotechnology and an interest in translating scientific research into accessible, evidence-based communication.
+I am a biotechnology postgraduate interested in translating scientific research and emerging technologies into clear, accurate, and accessible content.
 
-My writing interests include:
+My interests span antimicrobial resistance, infectious diseases, vaccines, immunology, translational biotechnology, biosensors, bioelectronics, diagnostics, and healthcare innovation.
 
-- Antimicrobial resistance and infectious diseases
-- Molecular biology and biotechnology
-- Healthcare innovation and diagnostics
-- Vaccines and immunology
-- Clinical research and scientific developments
-- Biotechnology industry and translational research
+Through this portfolio, I aim to demonstrate my ability to interpret scientific literature, communicate complex biological concepts, critically evaluate research findings, and explore developments across the life sciences.
 
 ## Portfolio Samples
 
-The portfolio includes scientific explainers, research commentary, literature reviews, research proposal concepts, scientific editing exercises, industry case studies, clinical research communication, and press releases.
+A collection of scientific and biotechnology writing across different formats and subject areas.
 
-**Currently developed:** 10 independent writing samples.
+The portfolio includes:
 
-[Explore Portfolio Samples](portfolio-samples/README.md)
+- Scientific explainers
+- Research paper breakdowns
+- Focused literature reviews
+- Research commentaries
+- Research proposal concept notes
+- Scientific content editing
+- Biotechnology industry case studies
+- Clinical research communication
+- Scientific press releases
+- Biotechnology technology briefs
+- Quality and regulatory explainers
 
-## Research Interests
+**[Explore All Portfolio Samples →](portfolio-samples/README.md)**
 
-My research interests include antimicrobial resistance, infectious diseases, vaccines, immunology, diagnostics, biosensors, and translational biotechnology.
+## Research & Technical Interests
 
-[Explore Research Notes](research-notes/README.md)
+- Antimicrobial resistance and infectious diseases
+- Vaccines and immunology
+- Translational biotechnology and therapeutics
+- Drug discovery and development
+- Biosensors and bioelectronics
+- Electrochemical sensing and point-of-care diagnostics
+- Clinical research and healthcare diagnostics
+- Biopharmaceutical manufacturing and quality systems
+
+## Writing Approach
+
+My approach to scientific communication is guided by five principles:
+
+- **Scientific accuracy:** Grounding content in credible research and reliable sources.
+- **Clarity:** Making complex scientific concepts understandable without oversimplifying them.
+- **Critical interpretation:** Distinguishing experimental findings from broader scientific conclusions.
+- **Evidence-based communication:** Supporting scientific claims with relevant literature and references.
+- **Context:** Connecting scientific developments to their wider research, clinical, and industry implications.
+
+## Research & Learning
+
+Alongside scientific writing, I continue to explore biotechnology research topics and emerging technologies through independent learning and research-based projects.
+
+**[Explore Research Notes](research-notes/README.md)**
 
 ## Writing Process
 
-My approach to scientific writing focuses on:
+A brief overview of my approach to research, source evaluation, scientific interpretation, drafting, and editing.
 
-- Understanding the research question and intended audience.
-- Using credible scientific literature and primary sources.
-- Maintaining scientific accuracy and appropriate terminology.
-- Distinguishing established findings from hypotheses and interpretations.
-- Communicating limitations and uncertainty responsibly.
-- Providing relevant references and source links.
-
-[Explore Writing Process](writing-process/README.md)
+**[Explore My Writing Process](writing-process/README.md)**
 
 ## Contact
 
-For scientific writing, research communication, and biotechnology-related collaborations, connect with me through [LinkedIn](www.linkedin.com/in/neelu-nargund-525102214)
+For scientific writing, research communication, and collaboration enquiries:
+
+- **GitHub:** [NeeluN15](https://github.com/NeeluN15)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/neelu-nargund-525102214/)
+
+---
+
+*This portfolio is a developing collection of research-based writing, scientific communication exercises, and biotechnology-focused analysis.*
+
 
 
