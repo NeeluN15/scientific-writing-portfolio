@@ -1,6 +1,52 @@
+# Research Paper Notes
+
+A structured collection of independent analyses of published scientific literature, combining detailed written summaries with visual research explainers.
+
+This section documents the process of understanding scientific publications, interpreting research findings, evaluating methodologies, and communicating complex scientific concepts through both written and visual formats.
+
 ## Research Paper Library
 
-Explore published scientific research through two complementary formats:
+Research papers are documented in two complementary formats:
 
-- [Written Research Summaries](./01-written-research-summaries/README.md) — Accessible explanations of research objectives, methods, findings and limitations.
-- [Visual Research Summaries](./02-visual-research-summaries/README.md) — Educational infographics and visual explainers that simplify complex scientific concepts.
+### 1. Written Research Summaries
+
+Detailed written analyses of selected scientific publications, covering:
+
+- Research background and objectives
+- Scientific questions and hypotheses
+- Experimental and computational methodologies
+- Major findings and interpretation
+- Biological mechanisms and significance
+- Limitations and future research directions
+
+[Explore Written Research Summaries](./written-research-summaries/README.md)
+
+### 2. Visual Research Summaries
+
+Visual explanations designed to make complex scientific research easier to understand through:
+
+- One-page research paper explainers
+- Biological mechanisms and pathways
+- Experimental and computational workflows
+- Molecular and cellular processes
+- Key findings and comparisons
+- Scientific applications and limitations
+
+[Explore Visual Research Summaries](./visual-research-summaries/README.md)
+
+## Areas of Research Interest
+
+- Antimicrobial resistance and infectious diseases
+- Cancer biology and pharmacology
+- Drug discovery and development
+- Vaccines and immunology
+- Molecular and cellular biology
+- Biosensors and diagnostics
+- Emerging biomedical technologies
+- Translational biotechnology
+
+## Documentation Approach
+
+Each paper is independently reviewed using its original publication as the primary source. Written and visual materials are developed to support scientific understanding, critical reading, and research communication.
+
+**Important:** These materials are independent educational analyses of published research. Original findings are credited to the respective authors. AI-assisted visuals are reviewed
