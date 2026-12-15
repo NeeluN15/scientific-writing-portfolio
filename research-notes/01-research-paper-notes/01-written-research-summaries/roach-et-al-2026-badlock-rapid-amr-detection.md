@@ -1,5 +1,7 @@
 # BADLOCK: A Rapid, Inexpensive Diagnostic for Bacterial Pathogen and Antimicrobial Resistance Detection
 
+![Visual summary of BADLOCK and CRISPR-Cas13a-based bacterial and AMR detection](../02-visual-research-summaries/badlock-rapid-bacterial-amr-detection-visual-summary.png)
+
 ## 1. Paper Information
 
 **Title:** A rapid, inexpensive diagnostic for bacterial pathogen and resistance detection in resource-limited settings
