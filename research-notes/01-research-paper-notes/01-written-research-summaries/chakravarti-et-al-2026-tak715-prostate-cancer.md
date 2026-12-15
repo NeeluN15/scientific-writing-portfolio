@@ -1,4 +1,4 @@
-![Visual summary of TAK-715 dual kinase inhibition in advanced prostate cancer](../visual-research-summaries/tak715-prostate-cancer-visual-summary.png)
+![Visual summary of TAK-715 dual kinase inhibition in advanced prostate cancer](../02-visual-research-summaries/tak715-prostate-cancer-visual-summary.png.png)
 
 # Dual Inhibition of p38α MAPK and Casein Kinase δ/ε in Advanced and Taxane-Resistant Prostate Cancer
 
